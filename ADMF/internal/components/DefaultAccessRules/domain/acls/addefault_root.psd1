@@ -1,6 +1,6 @@
 ﻿@{
 	Owner = 'S-1-5-32-544' # Administrators
-	Path = '%DOmainDN%'
+	Path = '%DomainDN%'
 }
 @{
     Owner = "S-1-5-32-544"
