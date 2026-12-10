@@ -49,3 +49,28 @@
 	ObjectCategory = 'systemDomainUpdates'
 	Owner          = '__DomainAdminsEx__'
 }
+@{
+	Path          = 'CN=VolumeTable,CN=FileLinks,CN=System,%DomainDN%'
+	Owner         = '%DomainSID%-512'
+	NoInheritance = $True
+}
+@{
+	Path  = 'CN=Domain System Volume,CN=DFSR-GlobalSettings,CN=System,%DomainDN%'
+	Owner = 'S-1-5-18'
+}
+@{
+	Path  = 'CN=Content,CN=Domain System Volume,CN=DFSR-GlobalSettings,CN=System,%DomainDN%'
+	Owner = 'S-1-5-18'
+}
+@{
+	Path  = 'CN=SYSVOL Share,CN=Content,CN=Domain System Volume,CN=DFSR-GlobalSettings,CN=System,%DomainDN%'
+	Owner = 'S-1-5-18'
+}
+@{
+	Path  = 'CN=Topology,CN=Domain System Volume,CN=DFSR-GlobalSettings,CN=System,%DomainDN%'
+	Owner = 'S-1-5-18'
+}
+@{
+	ObjectCategory = 'msDFSR-Member_DSV'
+	Owner          = 'S-1-5-18'
+}
