@@ -1,5 +1,10 @@
 ﻿# Changelog
 
+## 1.15.127 (2026-12-11)
+
+- Upd: Dependency versions to the latest relevant numbers
+- Upd: Component DefaultAccess - Added more default settings for Owner on DomainRoot and items under the System container
+
 ## 1.15.125 (2026-10-09)
 
 - Upd: Component DefaultAccess - Added partial content for RODCs
